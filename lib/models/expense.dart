@@ -1,4 +1,3 @@
-//expense
 import 'package:uuid/uuid.dart';
 import 'package:flutter/material.dart';
 
@@ -26,6 +25,10 @@ class Expense {
   final double amount;
   final DateTime date;
   final Category category;
+
+  String get formattedDate {
+    return '${date.month}/${date.day}/${date.year}';
+  }
 }
 
 class ExpenseBucket {
