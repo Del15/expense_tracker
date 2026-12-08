@@ -2,7 +2,7 @@ import 'package:expense_tracker/widgets/expenses.dart';
 import 'package:flutter/material.dart';
 
 ColorScheme kColorScheme = ColorScheme.fromSeed(
-  seedColor: Color.fromARGB(255, 96, 59, 181),
+  seedColor: Color.fromARGB(255, 21, 101, 42),
 );
 
 var kDarkColorScheme = ColorScheme.fromSeed(
