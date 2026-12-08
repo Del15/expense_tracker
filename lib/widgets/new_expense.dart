@@ -77,7 +77,7 @@ class _NewExpenseState extends State<NewExpense> {
       ),
     );
 
-    Navigator.pop(context); // NEW CHANGE
+    Navigator.pop(context); // close the modal after submitting the expense
   }
 
   @override
